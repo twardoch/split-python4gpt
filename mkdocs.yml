@@ -5,7 +5,6 @@ site_url: https://twardoch.github.io/split-python4gpt/
 repo_url: https://github.com/twardoch/split-python4gpt
 repo_name: twardoch/split-python4gpt
 edit_uri: edit/main/docs/
-
 theme:
   name: material
   palette:
@@ -26,10 +25,8 @@ theme:
     - navigation.top
     - search.suggest
     - content.code.copy
-
 plugins:
   - search
-
 markdown_extensions:
   - admonition
   - pymdownx.highlight:
@@ -39,7 +36,6 @@ markdown_extensions:
       alternate_style: true
   - toc:
       permalink: true
-
 nav:
   - Home: index.md
   - Installation: installation.md

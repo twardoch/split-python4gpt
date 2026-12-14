@@ -8,6 +8,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ## [Unreleased]
 
 ### Added
+
 - **MkDocs Material docs site** (`mkdocs.yml`, `docs/`) with pages for home,
   installation, usage, API reference, and changelog.
 - **GitHub Actions CI** (`.github/workflows/ci.yml`) covering Python 3.10–3.13
@@ -17,6 +18,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - `astor` dependency eliminated — replaced with stdlib `ast.unparse` (Python 3.9+).
 
 ### Changed
+
 - **Build system migrated** from PyScaffold/setuptools-scm to
   `hatchling` + `hatch-vcs`; `setup.cfg`, `setup.py`, and `tox.ini` removed.
 - **Python constraint broadened** to `>=3.10` (was `>=3.10,<3.11`), supporting
@@ -41,11 +43,13 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
   passes with graceful pytype fallback.
 
 ### Removed
+
 - `setup.cfg`, `setup.py`, `tox.ini`, `.isort.cfg` — superseded by
   `pyproject.toml` with hatchling.
 - `astor` as a runtime dependency (stdlib `ast.unparse` used instead).
 
 ### Fixed
+
 - `contextlib` was referenced in `infer_types` and `visit_FunctionDef` but
   not imported; import is now present.
 - `PLAN.md` for outlining development steps and `TODO.md` for tracking task completion.
@@ -60,6 +64,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - `__all__` to `src/split_python4gpt/__init__.py`.
 
 ### Changed
+
 - **Core Logic & Robustness:**
   - Clarified comments in `src/split_python4gpt/minifier.py`.
   - Improved error handling and logging in `PyTypingMinifier.infer_types`:
@@ -74,10 +79,12 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
   - Minor `flake8` issues (E501, E231) were ignored as per user instruction after `black` formatting.
 
 ### Removed
+
 - Unused instance variables (`py_path`, `out_py_path`, `pyi_path`, `py_code`) from `PyTypingMinifier`.
 - Unused import of `contextlib` from `src/split_python4gpt/minifier.py`.
 
 ### Fixed
+
 - Test failures related to minifier output expectations (e.g., quote style, trailing newlines).
 - Indentation errors in test files introduced during development.
 - Corrected `tests/data/out_test.py` to match actual minifier output.
